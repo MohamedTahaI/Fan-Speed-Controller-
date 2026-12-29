@@ -74,6 +74,3 @@ Fan Speed Controller/
 2. Load the generated `.hex` file into the ATmega32.
 3. Run the simulation and change the LM35 temperature to see the fan speed and LCD update.
 
-## License
-
-This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for details.
