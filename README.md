@@ -9,7 +9,18 @@ An embedded fan speed controller for the ATmega32 microcontroller, written in C.
 - Live display of the temperature and fan speed on an LCD
 - Modular driver design: separate modules for ADC, PWM, GPIO, LCD, DC motor, and LM35
 - Full Proteus simulation project included
+  
+## Circuit Schematic
 
+![Circuit Schematic](docs/schematic.png)
+
+The circuit is built around an ATmega32 microcontroller, with the following components:
+
+- **LM35** temperature sensor connected to ADC channel **PA0 (ADC0)**.
+- **L293D** motor driver that controls the DC fan. The ATmega32 drives its inputs and enable pin, and the enable pin receives the PWM signal to set the speed.
+- **16x2 LCD** (HD44780-compatible) that displays the temperature and fan speed.
+- A **DC motor** (fan) driven through the L293D.
+  
 ## Hardware Components
 
 - Microcontroller: ATmega32
