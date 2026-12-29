@@ -12,7 +12,7 @@ An embedded fan speed controller for the ATmega32 microcontroller, written in C.
   
 ## Circuit Schematic
 
-![Circuit Schematic](docs/schematic.png)
+![Circuit Schematic](schematic.png)
 
 The circuit is built around an ATmega32 microcontroller, with the following components:
 
